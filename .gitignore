@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+checkpoint.json
+venv/
+data/
+.env
+*.parquet
+old/
